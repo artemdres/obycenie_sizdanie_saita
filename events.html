@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+    <head>
+        <title>event</title>
+        <meta charset="utf-8">
+    </head>
+    <body>
+        <form >
+            <input placeholder="ведите имя" type="text" name="poisk">
+            <button type="submit" >поиск </button>
+        </form>
+        <h1 >event </h1>
+        {%for eventi in events%}
+            <h2> <a href="/event/{{eventi.id}}">{{eventi.nazvanie}}</a>, {{eventi.stimost}} </h2>
+        {%endfor%}
+        <h1> <a href="/dobavlenie_event"> добавить ивент</a></h2>
+    </body>
+</html>

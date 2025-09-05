@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Книга</title>
+        <meta charset="utf-8">
+    </head>
+    <body>
+        <form >
+            <input placeholder="min цену" type="text" name="min_cen">
+            <input placeholder="max цену" type="text" name="max_cen">
+            <button type="submit" >поиск </button>
+        </form>
+        <h1 >Все книги </h1>
+        {%for book in knigi%}
+            <h2> <a href="/book/{{book.id}}">{{book.nazvanie_book}}</a> </h2>
+        {%endfor%}
+        <h1> <a href="/dobavlenie_knigi2"> добавить книгу</a></h2>
+    </body>
+</html>

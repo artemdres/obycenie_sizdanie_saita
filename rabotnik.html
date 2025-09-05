@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+    <head>
+        <title>{{rab.id}}</title>
+        <meta charset="utf-8">
+    </head>
+    <body>
+        <h1 id='sekret_stranica'>это страница работника- {{rab.ima}}</h1>
+        <hr>
+        <h2>должность:{{rab.dolznost}} </h2>
+        <h2>возрост:{{rab.vozrast}} </h2>
+        <h2>зарплата:{{rab.zarplata}} </h2>
+        <div class="sekret">
+            <h2><a href="http://127.0.0.1:8000/">Клик чтобы выйти на главную страницу</a></h2>
+            <h2><a href="/book/{{secret_1}}/">Клик чтобы выйти на книгу номер-{{secret_1}}</a></h2>
+        </div>
+        <hr>
+    </body>
+</html>

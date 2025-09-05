@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Работники</title>
+        <meta charset="utf-8">
+    </head>
+    <body>
+        <form >
+            <input placeholder="ведите имя" type="text" name="poisk">
+            <button type="submit" >поиск </button>
+        </form>
+        <h1 >Все рабочии </h1>
+        {%for rabotnik in rabotniks%}
+            <h2> <a href="/rabotnik/{{rabotnik.id}}">{{rabotnik.ima}}</a>, {{rabotnik.vozrast}} </h2>
+        {%endfor%}
+
+    </body>
+</html>
